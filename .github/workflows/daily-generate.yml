@@ -43,12 +43,15 @@ jobs:
           start_day = datetime.date(2026, 11, 27)
           day = datetime.date.fromisoformat(os.environ['REQUESTED_DAY']) if os.environ.get('REQUESTED_DAY') else now.date()
           n = (day - start_day).days
+          n -= sum((start_day + datetime.timedelta(days=i)).weekday() == 6 for i in range(max(0,n)))
           questions = json.load(open("questions.json", encoding="utf8"))
           total_batches = len(questions) // 3
           manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
           publish = not manual or os.environ.get('MANUAL_PUBLISH') == 'true'
           expected_cron = '0 22 * * *' if now.dst() else '0 23 * * *'
           should_run = manual or os.environ.get('SCHEDULE_CRON') == expected_cron
+          quiz = should_run and day.weekday() == 6 and (not manual or publish or bool(os.environ.get('REQUESTED_DAY')))
+          should_run = should_run and not quiz
           batch = 0 if manual and not publish else n + 1
           if should_run and not 0 <= batch < total_batches:
               raise RuntimeError('Lot indisponible : vérifier la date et la banque de questions.')
@@ -57,19 +60,45 @@ jobs:
               out.write(f"start={batch*3}\n")
               out.write(f"day={day}\n")
               out.write(f"publish={str(publish).lower()}\n")
+              out.write(f"quiz={str(quiz).lower()}\n")
           print("date locale:",now.isoformat(),"lot:",batch+1,"exécuter:",should_run)
           PY
       - uses: actions/setup-python@v5
-        if: steps.plan.outputs.run == 'true'
+        if: steps.plan.outputs.run == 'true' || steps.plan.outputs.quiz == 'true'
         with:
           python-version: '3.11'
       - name: Dépendances
-        if: steps.plan.outputs.run == 'true'
+        if: steps.plan.outputs.run == 'true' || steps.plan.outputs.quiz == 'true'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y ffmpeg fonts-dejavu-core
           python -m pip install -r requirements.txt
           python -m pip install 'google-api-python-client>=2,<3' 'google-auth>=2,<3' 'google-auth-httplib2>=0.2,<1' 'requests>=2,<3'
+      - name: Générer et publier le quiz du dimanche
+        if: steps.plan.outputs.quiz == 'true'
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          QUIZ_DAY: ${{ steps.plan.outputs.day }}
+          QUIZ_PUBLISH: ${{ steps.plan.outputs.publish }}
+        run: |
+          python -m py_compile weekly_quiz.py
+          if [ "$QUIZ_PUBLISH" = "true" ]; then
+            python weekly_quiz.py --day "$QUIZ_DAY" --publish
+          else
+            python weekly_quiz.py --day "$QUIZ_DAY"
+          fi
+      - name: Conserver les vidéos du quiz
+        if: ${{ !cancelled() && steps.plan.outputs.quiz == 'true' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: quiz-${{ steps.plan.outputs.day }}-${{ github.run_number }}
+          path: quiz_output/part*/quiz.mp4
+          retention-days: 14
+          if-no-files-found: error
       - name: Vérifier les assets et générer le Short
         id: video
         if: steps.plan.outputs.run == 'true'
