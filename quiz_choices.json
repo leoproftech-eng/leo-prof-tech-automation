@@ -1,0 +1,200 @@
+{
+  "q001": [
+    "Connexion locale sans fil et réseau mondial",
+    "Deux noms du même réseau",
+    "Deux types de câble",
+    "Deux moteurs de recherche"
+  ],
+  "q002": [
+    "Ajouter une deuxième preuve d’identité",
+    "Remplacer le mot de passe par un nom",
+    "Accélérer le Wi-Fi",
+    "Chiffrer tous les fichiers"
+  ],
+  "q003": [
+    "Associer noms de domaine et adresses IP",
+    "Compresser les pages web",
+    "Stocker les mots de passe",
+    "Filtrer les publicités"
+  ],
+  "q004": [
+    "Non, elle peut produire des erreurs",
+    "Oui, si la réponse est longue",
+    "Oui, si elle cite un site",
+    "Oui, si elle répond rapidement"
+  ],
+  "q005": [
+    "Même effet final si répétée",
+    "Réponse toujours plus rapide",
+    "Nouvelle ressource à chaque appel",
+    "Requête sans authentification"
+  ],
+  "q006": [
+    "La sauvegarde conserve des versions",
+    "Les deux effacent toujours les fichiers",
+    "La synchronisation garde toutes les versions",
+    "La sauvegarde réplique chaque suppression"
+  ],
+  "q007": [
+    "Le son a besoin de matière",
+    "La lumière bloque les vibrations",
+    "Le froid arrête tout mouvement",
+    "La gravité absorbe le son"
+  ],
+  "q008": [
+    "La lumière est plus rapide que le son",
+    "Le tonnerre voyage dans le sol uniquement",
+    "La pluie ralentit uniquement la lumière",
+    "Le son apparaît avant l’éclair"
+  ],
+  "q009": [
+    "L’inclinaison de l’axe terrestre",
+    "La rotation quotidienne seule",
+    "Les phases de la Lune",
+    "Les variations du vent solaire"
+  ],
+  "q010": [
+    "Le corps a toujours besoin d’oxygène",
+    "Le cœur ne pompe que la nuit",
+    "Le sommeil arrête la circulation",
+    "Le cerveau produit directement le sang"
+  ],
+  "q011": [
+    "Argile, papyrus et parchemin",
+    "Plastique et polyester",
+    "Papier numérique et carton",
+    "Pellicule et microfilm"
+  ],
+  "q012": [
+    "Une convention historique",
+    "Une loi de la gravité",
+    "La durée d’une rotation terrestre",
+    "La durée d’une orbite lunaire"
+  ],
+  "q013": [
+    "La portion éclairée visible varie",
+    "La Lune change réellement de taille",
+    "La Terre cache toujours le Soleil",
+    "La Lune produit sa propre lumière"
+  ],
+  "q014": [
+    "La glace est moins dense que l’eau",
+    "La glace est plus dense que l’eau",
+    "La glace ne contient pas de matière",
+    "L’eau liquide repousse le froid"
+  ],
+  "q015": [
+    "La chlorophylle renvoie du vert",
+    "Les racines produisent du vert lumineux",
+    "Les feuilles absorbent tout le vert",
+    "Les feuilles reflètent uniquement le rouge"
+  ],
+  "q016": [
+    "L’air diffuse davantage la lumière bleue",
+    "Le ciel reflète uniquement les océans",
+    "Le Soleil émet seulement du bleu",
+    "L’oxygène produit une lumière bleue"
+  ],
+  "q017": [
+    "Il indique une quantité nulle et une position",
+    "Il remplace tous les chiffres pairs",
+    "Il représente toujours une quantité positive",
+    "Il indique uniquement une fraction"
+  ],
+  "q018": [
+    "Grâce aux branchies",
+    "Grâce aux écailles",
+    "Grâce aux nageoires",
+    "Grâce à la vessie natatoire"
+  ],
+  "q019": [
+    "Sa rotation est synchrone avec son orbite",
+    "Elle ne tourne jamais sur elle-même",
+    "Elle tourne deux fois par orbite",
+    "La Terre ne tourne pas"
+  ],
+  "q020": [
+    "Des régions magnétiques peuvent s’aligner",
+    "Tous les métaux sont chargés négativement",
+    "Le fer fond à proximité de l’aimant",
+    "La gravité augmente autour de l’aimant"
+  ],
+  "q021": [
+    "Du magma remonte vers la surface",
+    "La pluie creuse directement le magma",
+    "Les nuages déposent de la lave",
+    "Les glaciers fabriquent du magma"
+  ],
+  "q022": [
+    "Pour la mémoire et la récupération",
+    "Pour arrêter définitivement la digestion",
+    "Pour remplacer l’oxygène",
+    "Pour supprimer le besoin de nourriture"
+  ],
+  "q023": [
+    "Oui, une étoile alimentée par fusion",
+    "Non, une planète gazeuse",
+    "Non, un satellite naturel",
+    "Non, une comète très chaude"
+  ],
+  "q024": [
+    "La lumière est déviée dans les gouttes",
+    "Les gouttes produisent des pigments",
+    "Les nuages émettent des lasers",
+    "Le vent sépare les molécules d’air"
+  ],
+  "q025": [
+    "Pour la nourriture et la reproduction",
+    "Pour éviter toute lumière solaire",
+    "Pour changer définitivement d’espèce",
+    "Pour suivre uniquement les phases lunaires"
+  ],
+  "q026": [
+    "Court terme contre tendances longues",
+    "Le climat change chaque heure uniquement",
+    "La météo décrit uniquement les océans",
+    "Les deux désignent la même durée"
+  ],
+  "q027": [
+    "Une grille de données codées",
+    "Une photo miniature du site",
+    "Un signal sonore invisible",
+    "Une antenne radio intégrée"
+  ],
+  "q028": [
+    "La réfraction de la lumière",
+    "La fusion du plastique",
+    "La dilatation de l’air",
+    "La réflexion sur un miroir métallique"
+  ],
+  "q029": [
+    "Pour récolter nectar et pollen",
+    "Pour fabriquer les pétales",
+    "Pour manger les racines",
+    "Pour refroidir les fleurs"
+  ],
+  "q030": [
+    "Une unité de distance",
+    "Une unité de temps",
+    "Une unité de vitesse",
+    "Une unité de masse"
+  ],
+  "q031": [
+    "Un déplacement brutal de roches sur une faille",
+    "La rotation quotidienne seule",
+    "La pression des nuages",
+    "Les marées atmosphériques seules"
+  ],
+  "q032": [
+    "Transporter principalement l’oxygène",
+    "Produire les anticorps",
+    "Digérer les aliments",
+    "Fabriquer les os"
+  ],
+  "q033": [
+    "Deux groupes entiers égaux sans reste",
+    "Deux groupes avec un reste de un",
+    "Un nombre toujours positif",
+    "Un multiple obligatoire de trois"
+  ]
+}
