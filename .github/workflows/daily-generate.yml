@@ -2,7 +2,7 @@ name: Léo & le Prof - Génération et publication quotidienne (lots vérifiés)
 on:
   schedule:
     # Heure locale du Québec, été comme hiver.
-    - cron: '0 18 * * *'
+    - cron: '0,30 18-19 * * *'
       timezone: 'America/Toronto'
   workflow_dispatch:
     inputs:
@@ -51,7 +51,7 @@ jobs:
           should_run = manual or os.environ.get('GITHUB_EVENT_NAME') == 'schedule'
           quiz = should_run and day.weekday() == 6 and (not manual or publish or bool(os.environ.get('REQUESTED_DAY')))
           should_run = should_run and not quiz
-          batch = 0 if manual and not publish else n + 1
+          batch = 0 if manual and not publish and not os.environ.get('REQUESTED_DAY') else n + 1
           if should_run and not 0 <= batch < total_batches:
               raise RuntimeError('Lot indisponible : vérifier la date et la banque de questions.')
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
