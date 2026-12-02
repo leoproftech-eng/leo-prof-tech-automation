@@ -262,5 +262,173 @@
     "question": "Pourquoi un nombre pair est-il divisible par deux ?",
     "answer": "C'est précisément la définition d'un entier pair : on peut le partager en deux groupes entiers égaux, sans reste.",
     "source": "https://www.britannica.com/science/number-mathematics"
+  },
+  {
+    "id": "q034",
+    "category": "Astronomie",
+    "level": "débutant",
+    "question": "Quelle est la plus grande planète du système solaire ?",
+    "answer": "Jupiter, une géante gazeuse.",
+    "source": "https://science.nasa.gov/solar-system/planets/"
+  },
+  {
+    "id": "q035",
+    "category": "Géographie",
+    "level": "débutant",
+    "question": "À quoi sert la latitude ?",
+    "answer": "Elle indique la position angulaire au nord ou au sud de l'équateur.",
+    "source": "https://oceanservice.noaa.gov/facts/latitude.html"
+  },
+  {
+    "id": "q036",
+    "category": "Biologie",
+    "level": "débutant",
+    "question": "Un requin peut-il vivre plus de deux siècles ?",
+    "answer": "Oui, les estimations pour le requin du Groenland dépassent 250 ans.",
+    "source": "https://oceanservice.noaa.gov/facts/greenland-shark.html"
+  },
+  {
+    "id": "q037",
+    "category": "Astronomie",
+    "level": "débutant",
+    "question": "Combien de planètes compte notre système solaire ?",
+    "answer": "Huit planètes tournent autour du Soleil.",
+    "source": "https://science.nasa.gov/solar-system/planets/"
+  },
+  {
+    "id": "q038",
+    "category": "Géographie",
+    "level": "débutant",
+    "question": "À quoi sert la longitude ?",
+    "answer": "Elle indique la position angulaire à l'est ou à l'ouest du méridien de référence.",
+    "source": "https://oceanservice.noaa.gov/facts/longitude.html"
+  },
+  {
+    "id": "q039",
+    "category": "Nature",
+    "level": "débutant",
+    "question": "Quelle part de la production d'oxygène terrestre provient de l'océan ?",
+    "answer": "Environ la moitié, surtout grâce au plancton photosynthétique.",
+    "source": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+  },
+  {
+    "id": "q040",
+    "category": "Astronomie",
+    "level": "débutant",
+    "question": "Quelle planète est la plus proche du Soleil ?",
+    "answer": "Mercure.",
+    "source": "https://science.nasa.gov/solar-system/planets/"
+  },
+  {
+    "id": "q041",
+    "category": "Géographie",
+    "level": "débutant",
+    "question": "Qu'est-ce qu'une île-barrière ?",
+    "answer": "Une accumulation de sable formant une île allongée parallèlement au littoral.",
+    "source": "https://oceanservice.noaa.gov/facts/barrier-islands.html"
+  },
+  {
+    "id": "q042",
+    "category": "Biologie",
+    "level": "débutant",
+    "question": "Qu'est-ce que le plancton ?",
+    "answer": "Des organismes qui dérivent au gré des courants.",
+    "source": "https://oceanservice.noaa.gov/facts/plankton.html"
+  },
+  {
+    "id": "q043",
+    "category": "Astronomie",
+    "level": "débutant",
+    "question": "En quelle année Pluton est-elle devenue une planète naine ?",
+    "answer": "En 2006, selon la classification de l'Union astronomique internationale.",
+    "source": "https://science.nasa.gov/solar-system/planets/"
+  },
+  {
+    "id": "q044",
+    "category": "Géographie",
+    "level": "débutant",
+    "question": "Où les méridiens se rejoignent-ils ?",
+    "answer": "Aux deux pôles de la Terre.",
+    "source": "https://oceanservice.noaa.gov/facts/longitude.html"
+  },
+  {
+    "id": "q045",
+    "category": "Biologie",
+    "level": "débutant",
+    "question": "Comment estime-t-on l'âge du requin du Groenland ?",
+    "answer": "Notamment par datation au carbone des protéines du cristallin de ses yeux.",
+    "source": "https://oceanservice.noaa.gov/facts/greenland-shark.html"
+  },
+  {
+    "id": "q046",
+    "category": "Astronomie",
+    "level": "débutant",
+    "question": "Quelles sont les deux géantes de glace du système solaire ?",
+    "answer": "Uranus et Neptune.",
+    "source": "https://science.nasa.gov/solar-system/planets/"
+  },
+  {
+    "id": "q047",
+    "category": "Géographie",
+    "level": "débutant",
+    "question": "Quelle ligne sépare les hémisphères nord et sud ?",
+    "answer": "L'équateur, situé à zéro degré de latitude.",
+    "source": "https://oceanservice.noaa.gov/facts/latitude.html"
+  },
+  {
+    "id": "q048",
+    "category": "Nature",
+    "level": "débutant",
+    "question": "Comment les îles-barrières protègent-elles les côtes ?",
+    "answer": "Leurs dunes et leur végétation atténuent l'énergie des vagues.",
+    "source": "https://oceanservice.noaa.gov/facts/barrier-islands.html"
+  },
+  {
+    "id": "q049",
+    "category": "Astronomie",
+    "level": "débutant",
+    "question": "Qu'est-ce qu'une exoplanète ?",
+    "answer": "Une planète située en dehors de notre système solaire.",
+    "source": "https://science.nasa.gov/solar-system/planets/"
+  },
+  {
+    "id": "q050",
+    "category": "Géographie",
+    "level": "débutant",
+    "question": "Dans quel pays se trouve Greenwich ?",
+    "answer": "En Angleterre, au Royaume-Uni.",
+    "source": "https://oceanservice.noaa.gov/facts/longitude.html"
+  },
+  {
+    "id": "q051",
+    "category": "Biologie",
+    "level": "débutant",
+    "question": "De quoi se nourrit généralement le zooplancton ?",
+    "answer": "Beaucoup de ses espèces consomment du phytoplancton.",
+    "source": "https://oceanservice.noaa.gov/facts/plankton.html"
+  },
+  {
+    "id": "q052",
+    "category": "Astronomie",
+    "level": "débutant",
+    "question": "Quel est le plus grand objet de la ceinture principale d'astéroïdes ?",
+    "answer": "Cérès, une planète naine entre Mars et Jupiter.",
+    "source": "https://science.nasa.gov/solar-system/planets/"
+  },
+  {
+    "id": "q053",
+    "category": "Géographie",
+    "level": "débutant",
+    "question": "À quelle latitude se trouve le pôle Nord ?",
+    "answer": "À 90 degrés nord.",
+    "source": "https://oceanservice.noaa.gov/facts/latitude.html"
+  },
+  {
+    "id": "q054",
+    "category": "Nature",
+    "level": "débutant",
+    "question": "Pourquoi le phytoplancton photosynthétique vit-il surtout près de la surface ?",
+    "answer": "Il a besoin de lumière solaire pour réaliser la photosynthèse.",
+    "source": "https://oceanservice.noaa.gov/facts/plankton.html"
   }
 ]
