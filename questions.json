@@ -193,242 +193,242 @@
   },
   {
     "id": "q025",
-    "category": "Technologies d'entreprise",
+    "category": "Cybersécurité",
     "level": "débutant",
-    "question": "Quelle différence entre CRM et ERP ?",
-    "answer": "Le CRM gère les relations clients. L'ERP intègre notamment les finances, les stocks et les opérations.",
-    "source": "https://learn.microsoft.com/fr-fr/power-apps/"
+    "question": "Pourquoi utiliser un mot de passe différent pour chaque compte ?",
+    "answer": "Si un site subit une fuite, les pirates ne pourront pas réutiliser ce même mot de passe sur tes autres comptes. Un gestionnaire de mots de passe peut t'aider.",
+    "source": "https://www.cisa.gov/secure-our-world/use-strong-passwords"
   },
   {
     "id": "q026",
-    "category": "Technologies d'entreprise",
-    "level": "intermédiaire",
-    "question": "À quoi sert un webhook ?",
-    "answer": "Il transmet automatiquement une notification HTTP lorsqu'un événement survient.",
-    "source": "https://learn.microsoft.com/fr-fr/power-apps/"
+    "category": "Smartphone",
+    "level": "débutant",
+    "question": "Pourquoi faut-il mettre son téléphone à jour ?",
+    "answer": "Les mises à jour corrigent des failles de sécurité et des bugs. Active les mises à jour automatiques pour mieux protéger ton appareil.",
+    "source": "https://www.cisa.gov/secure-our-world/update-software"
   },
   {
     "id": "q027",
-    "category": "Technologies d'entreprise",
-    "level": "expert",
-    "question": "Pourquoi utiliser une file de messages entre deux applications ?",
-    "answer": "Elle découple les systèmes, absorbe les pics de charge et permet de retraiter les messages en cas de panne.",
-    "source": "https://learn.microsoft.com/fr-fr/power-apps/"
+    "category": "Internet",
+    "level": "débutant",
+    "question": "Que signifie le petit cadenas dans ton navigateur ?",
+    "answer": "Il indique que la connexion au site est chiffrée. Mais attention : même un site frauduleux peut avoir une connexion sécurisée.",
+    "source": "https://www.ncsc.gov.uk/collection/phishing-scams"
   },
   {
     "id": "q028",
-    "category": "Réseaux",
+    "category": "Fraudes",
     "level": "débutant",
-    "question": "À quoi sert DHCP ?",
-    "answer": "Il attribue automatiquement des paramètres réseau comme l'adresse IP et la passerelle.",
-    "source": "https://www.cloudflare.com/learning/network-layer/"
+    "question": "Pourquoi un SMS de livraison peut-il être dangereux ?",
+    "answer": "Il peut contenir un faux lien qui cherche à voler tes informations. Vérifie la livraison directement sur le site officiel du transporteur.",
+    "source": "https://www.antifraudcentre-centreantifraude.ca/"
   },
   {
     "id": "q029",
-    "category": "Réseaux",
-    "level": "intermédiaire",
-    "question": "Quelle différence entre TCP et UDP ?",
-    "answer": "TCP fournit un flux fiable et ordonné. UDP transmet des datagrammes sans garantir leur livraison.",
-    "source": "https://www.cloudflare.com/learning/network-layer/"
+    "category": "Vie privée",
+    "level": "débutant",
+    "question": "La navigation privée te rend-elle invisible sur Internet ?",
+    "answer": "Non ! Elle limite les traces conservées dans ton navigateur. Les sites et ton fournisseur Internet peuvent encore voir certaines de tes activités.",
+    "source": "https://support.mozilla.org/fr/kb/navigation-privee"
   },
   {
     "id": "q030",
-    "category": "Réseaux",
-    "level": "expert",
-    "question": "Pourquoi segmenter un réseau avec des VLAN ?",
-    "answer": "Les VLAN séparent les domaines de diffusion. Le routage et les règles de sécurité contrôlent ensuite les échanges.",
-    "source": "https://www.cloudflare.com/learning/network-layer/"
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "Comment fonctionne un code QR ?",
+    "answer": "C'est une image qui encode des informations, souvent un lien. Ton appareil photo peut les lire. Vérifie toujours l'adresse avant de l'ouvrir.",
+    "source": "https://www.ftc.gov/"
   },
   {
     "id": "q031",
-    "category": "Cybersécurité",
+    "category": "Informatique",
     "level": "débutant",
-    "question": "Qu'est-ce que le phishing ?",
-    "answer": "Une tentative de tromper une personne pour obtenir des informations ou lui faire exécuter une action dangereuse.",
-    "source": "https://www.cisa.gov/"
+    "question": "Quelle différence entre la mémoire RAM et le stockage ?",
+    "answer": "La RAM sert de mémoire de travail pendant que tu utilises tes applications. Le stockage conserve tes fichiers même quand tu éteins l'appareil.",
+    "source": "https://www.kingston.com/en/blog/pc-performance/memory-vs-storage"
   },
   {
     "id": "q032",
-    "category": "Cybersécurité",
-    "level": "intermédiaire",
-    "question": "Quelle différence entre chiffrement et hachage ?",
-    "answer": "Le chiffrement est réversible avec la clé appropriée. Le hachage produit une empreinte conçue pour être difficile à inverser.",
-    "source": "https://www.cisa.gov/"
+    "category": "Cloud",
+    "level": "débutant",
+    "question": "Où sont stockées tes photos dans le cloud ?",
+    "answer": "Elles sont conservées sur des ordinateurs distants appelés serveurs. Tu peux les retrouver sur plusieurs appareils grâce à ton compte.",
+    "source": "https://azure.microsoft.com/fr-fr/resources/cloud-computing-dictionary/what-is-cloud-computing"
   },
   {
     "id": "q033",
-    "category": "Cybersécurité",
-    "level": "expert",
-    "question": "Quel est le principe du Zero Trust ?",
-    "answer": "Ne pas accorder une confiance implicite selon la localisation réseau. Vérifier les accès et limiter les privilèges.",
-    "source": "https://www.cisa.gov/"
+    "category": "Sécurité",
+    "level": "débutant",
+    "question": "Que faire si quelqu'un te demande un code reçu par SMS ?",
+    "answer": "Ne le communique pas. Ce code peut permettre de se connecter à ton compte. Contacte directement le service concerné en cas de doute.",
+    "source": "https://www.antifraudcentre-centreantifraude.ca/"
   },
   {
     "id": "q034",
-    "category": "Intelligence artificielle",
+    "category": "IA",
     "level": "débutant",
-    "question": "Qu'est-ce qu'un LLM ?",
-    "answer": "Un modèle de langage entraîné sur de grandes quantités de données pour traiter et générer du texte.",
-    "source": "https://learn.microsoft.com/fr-fr/azure/ai-services/"
+    "question": "Comment une IA peut-elle créer une fausse vidéo ?",
+    "answer": "Des outils peuvent générer ou modifier un visage et une voix. Une vidéo réaliste n'est donc pas une preuve suffisante : vérifie sa provenance.",
+    "source": "https://www.nist.gov/itl/ai-risk-management-framework"
   },
   {
     "id": "q035",
-    "category": "Intelligence artificielle",
-    "level": "intermédiaire",
-    "question": "À quoi sert le RAG ?",
-    "answer": "Il récupère des informations pertinentes avant la génération pour mieux ancrer la réponse dans des documents.",
-    "source": "https://learn.microsoft.com/fr-fr/azure/ai-services/"
+    "category": "Smartphone",
+    "level": "débutant",
+    "question": "Pourquoi certaines applications demandent-elles ta localisation ?",
+    "answer": "Certaines en ont besoin, comme une application de navigation. Pour les autres, vérifie si cette autorisation est vraiment nécessaire dans les réglages.",
+    "source": "https://support.google.com/android/"
   },
   {
     "id": "q036",
-    "category": "Intelligence artificielle",
-    "level": "expert",
-    "question": "Pourquoi utiliser des embeddings ?",
-    "answer": "Ils représentent les données sous forme de vecteurs pour comparer leur proximité sémantique, notamment lors d'une recherche.",
-    "source": "https://learn.microsoft.com/fr-fr/azure/ai-services/"
+    "category": "Internet",
+    "level": "débutant",
+    "question": "Pourquoi ton Wi-Fi ralentit-il loin du routeur ?",
+    "answer": "Le signal s'affaiblit avec la distance et peut être bloqué par les murs. Se rapprocher du routeur peut améliorer la connexion.",
+    "source": "https://support.apple.com/"
   },
   {
     "id": "q037",
-    "category": "Bases de données",
+    "category": "Fraudes",
     "level": "débutant",
-    "question": "À quoi sert une clé primaire ?",
-    "answer": "Elle identifie de façon unique chaque ligne d'une table.",
-    "source": "https://www.postgresql.org/docs/"
+    "question": "Un appel affichant le numéro de ta banque est-il forcément authentique ?",
+    "answer": "Non, un fraudeur peut falsifier le numéro affiché. Raccroche et appelle le numéro officiel inscrit sur ta carte bancaire.",
+    "source": "https://www.antifraudcentre-centreantifraude.ca/"
   },
   {
     "id": "q038",
-    "category": "Bases de données",
-    "level": "intermédiaire",
-    "question": "Pourquoi créer un index SQL ?",
-    "answer": "Il accélère certaines recherches, au prix d'espace supplémentaire et d'un coût lors des écritures.",
-    "source": "https://www.postgresql.org/docs/"
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "Comment ton téléphone sait-il où tu te trouves ?",
+    "answer": "Il peut combiner les signaux de satellites GPS, les réseaux Wi-Fi et les antennes mobiles pour estimer ta position.",
+    "source": "https://www.gps.gov/"
   },
   {
     "id": "q039",
-    "category": "Bases de données",
-    "level": "expert",
-    "question": "À quoi sert l'isolation des transactions ?",
-    "answer": "Elle contrôle la visibilité des opérations concurrentes pour limiter les incohérences selon le niveau choisi.",
-    "source": "https://www.postgresql.org/docs/"
+    "category": "Vie privée",
+    "level": "débutant",
+    "question": "Pourquoi certains sites te demandent-ils d'accepter des cookies ?",
+    "answer": "Les cookies mémorisent des informations comme tes préférences. Certains servent aussi à suivre ton activité à des fins publicitaires.",
+    "source": "https://www.cnil.fr/fr/cookies-et-autres-traceurs"
   },
   {
     "id": "q040",
-    "category": "Systèmes",
+    "category": "Informatique",
     "level": "débutant",
-    "question": "Qu'est-ce qu'une image Docker ?",
-    "answer": "Un modèle contenant les fichiers et dépendances nécessaires au lancement d'un conteneur.",
-    "source": "https://docs.docker.com/"
+    "question": "Pourquoi redémarrer un appareil peut-il résoudre un problème ?",
+    "answer": "Le redémarrage ferme les processus en cours et libère la mémoire de travail. Cela peut éliminer certains problèmes temporaires.",
+    "source": "https://support.microsoft.com/"
   },
   {
     "id": "q041",
-    "category": "Systèmes",
-    "level": "intermédiaire",
-    "question": "Pourquoi utiliser un volume Docker ?",
-    "answer": "Il permet de conserver des données indépendamment du cycle de vie du conteneur.",
-    "source": "https://docs.docker.com/"
+    "category": "Sécurité",
+    "level": "débutant",
+    "question": "Pourquoi faut-il sauvegarder ses photos importantes ?",
+    "answer": "Un téléphone peut être perdu, cassé ou volé. Une copie indépendante permet de retrouver tes souvenirs même si ton appareil disparaît.",
+    "source": "https://www.cyber.gc.ca/"
   },
   {
     "id": "q042",
-    "category": "Systèmes",
-    "level": "expert",
-    "question": "À quoi sert un contrôle de disponibilité dans Kubernetes ?",
-    "answer": "Une sonde de readiness indique si un conteneur est prêt à recevoir du trafic.",
-    "source": "https://docs.docker.com/"
+    "category": "Internet",
+    "level": "débutant",
+    "question": "Quelle différence entre un navigateur et un moteur de recherche ?",
+    "answer": "Le navigateur ouvre les pages web. Le moteur de recherche t'aide à trouver ces pages. Chrome est un navigateur, Google Search est un moteur.",
+    "source": "https://www.mozilla.org/"
   },
   {
     "id": "q043",
-    "category": "Technologies d'entreprise",
+    "category": "IA",
     "level": "débutant",
-    "question": "Qu'est-ce qu'un ATS ?",
-    "answer": "Un logiciel qui centralise les candidatures et les étapes du recrutement.",
-    "source": "https://learn.microsoft.com/fr-fr/power-platform/"
+    "question": "Pourquoi éviter de donner des informations confidentielles à une IA ?",
+    "answer": "Selon le service et ses réglages, tes messages peuvent être conservés ou traités. Évite de partager tes mots de passe et les données sensibles.",
+    "source": "https://www.priv.gc.ca/"
   },
   {
     "id": "q044",
-    "category": "Technologies d'entreprise",
-    "level": "intermédiaire",
-    "question": "À quoi sert Microsoft Dataverse ?",
-    "answer": "Il stocke et sécurise des données métier utilisables notamment par les applications Power Platform.",
-    "source": "https://learn.microsoft.com/fr-fr/power-platform/"
+    "category": "Smartphone",
+    "level": "débutant",
+    "question": "Le mode avion désactive-t-il toujours le Wi-Fi ?",
+    "answer": "Il coupe généralement la connexion cellulaire. Tu peux souvent réactiver le Wi-Fi et le Bluetooth séparément, selon ton appareil.",
+    "source": "https://support.apple.com/"
   },
   {
     "id": "q045",
-    "category": "Technologies d'entreprise",
-    "level": "expert",
-    "question": "Pourquoi utiliser un identifiant externe dans une intégration CRM ?",
-    "answer": "Il permet de retrouver le même enregistrement entre systèmes et de réduire les doublons lors des synchronisations.",
-    "source": "https://learn.microsoft.com/fr-fr/power-platform/"
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "Comment le paiement sans contact fonctionne-t-il ?",
+    "answer": "Une technologie de communication à très courte distance permet à la carte ou au téléphone d'échanger des informations avec le terminal.",
+    "source": "https://www.nfc-forum.org/"
   },
   {
     "id": "q046",
-    "category": "Réseaux",
+    "category": "Réseaux sociaux",
     "level": "débutant",
-    "question": "Qu'est-ce qu'une adresse IP privée ?",
-    "answer": "Une adresse destinée aux réseaux internes, non routée directement sur Internet public.",
-    "source": "https://www.cloudflare.com/learning/dns/"
+    "question": "Pourquoi vois-tu souvent des vidéos qui ressemblent à celles que tu regardes ?",
+    "answer": "Les recommandations utilisent notamment tes interactions pour proposer des contenus susceptibles de t'intéresser. Elles ne représentent pas forcément tous les points de vue.",
+    "source": "https://support.google.com/youtube/"
   },
   {
     "id": "q047",
-    "category": "Réseaux",
-    "level": "intermédiaire",
-    "question": "À quoi sert le NAT ?",
-    "answer": "Il traduit des adresses IP et parfois des ports lors du passage entre réseaux.",
-    "source": "https://www.cloudflare.com/learning/dns/"
+    "category": "Internet",
+    "level": "débutant",
+    "question": "Un Wi-Fi public est-il toujours sécuritaire ?",
+    "answer": "Non. Évite les réseaux inconnus et les opérations sensibles si tu n'as pas confiance. Préfère les données mobiles en cas de doute.",
+    "source": "https://www.cyber.gc.ca/"
   },
   {
     "id": "q048",
-    "category": "Réseaux",
-    "level": "expert",
-    "question": "Quel est le rôle du TTL DNS ?",
-    "answer": "Il indique combien de temps une réponse DNS peut être conservée en cache avant une nouvelle résolution.",
-    "source": "https://www.cloudflare.com/learning/dns/"
+    "category": "Smartphone",
+    "level": "débutant",
+    "question": "Pourquoi la batterie de ton téléphone dure-t-elle moins longtemps avec l'âge ?",
+    "answer": "Les batteries rechargeables vieillissent chimiquement. Elles peuvent stocker moins d'énergie après de nombreux cycles de charge.",
+    "source": "https://support.apple.com/"
   },
   {
     "id": "q049",
-    "category": "Cybersécurité",
+    "category": "Vie privée",
     "level": "débutant",
-    "question": "À quoi sert un pare-feu ?",
-    "answer": "Il filtre les communications réseau selon des règles définies.",
-    "source": "https://www.nist.gov/cybersecurity"
+    "question": "Pourquoi une application gratuite peut-elle rapporter de l'argent ?",
+    "answer": "Elle peut gagner de l'argent grâce à la publicité, aux achats intégrés ou aux abonnements. Gratuit ne veut pas toujours dire sans contrepartie.",
+    "source": "https://www.priv.gc.ca/"
   },
   {
     "id": "q050",
-    "category": "Cybersécurité",
-    "level": "intermédiaire",
-    "question": "Qu'est-ce que le moindre privilège ?",
-    "answer": "Accorder uniquement les permissions nécessaires pour accomplir une tâche.",
-    "source": "https://www.nist.gov/cybersecurity"
+    "category": "Informatique",
+    "level": "débutant",
+    "question": "Supprimer un fichier le fait-il disparaître immédiatement ?",
+    "answer": "Pas toujours. Il peut rester dans la corbeille, dans une sauvegarde ou être récupérable. Vérifie les options de suppression de ton appareil.",
+    "source": "https://support.microsoft.com/"
   },
   {
     "id": "q051",
-    "category": "Cybersécurité",
-    "level": "expert",
-    "question": "Pourquoi isoler les sauvegardes du réseau principal ?",
-    "answer": "Pour réduire le risque qu'une compromission ou un rançongiciel rende aussi les sauvegardes inutilisables.",
-    "source": "https://www.nist.gov/cybersecurity"
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "Quelle différence entre le Bluetooth et le Wi-Fi ?",
+    "answer": "Le Bluetooth relie souvent des appareils proches, comme des écouteurs. Le Wi-Fi sert surtout à connecter des appareils à un réseau local.",
+    "source": "https://www.bluetooth.com/"
   },
   {
     "id": "q052",
-    "category": "Intelligence artificielle",
+    "category": "Fraudes",
     "level": "débutant",
-    "question": "Qu'est-ce qu'une hallucination de l'IA ?",
-    "answer": "Une réponse générée qui paraît plausible mais contient des informations incorrectes.",
-    "source": "https://www.nist.gov/itl/ai-risk-management-framework"
+    "question": "Pourquoi les fraudeurs veulent-ils que tu agisses très vite ?",
+    "answer": "L'urgence t'empêche de réfléchir et de vérifier. Si un message exige un paiement immédiat, prends le temps de contacter l'organisme officiel.",
+    "source": "https://www.antifraudcentre-centreantifraude.ca/"
   },
   {
     "id": "q053",
-    "category": "Intelligence artificielle",
-    "level": "intermédiaire",
-    "question": "Que signifie fenêtre de contexte ?",
-    "answer": "La quantité de tokens qu'un modèle peut traiter dans son contexte lors d'une interaction.",
-    "source": "https://www.nist.gov/itl/ai-risk-management-framework"
+    "category": "Culture numérique",
+    "level": "débutant",
+    "question": "Que signifie une pièce jointe dans un courriel ?",
+    "answer": "C'est un fichier envoyé avec le message, comme une photo ou un document. N'ouvre pas une pièce jointe inattendue sans vérifier son origine.",
+    "source": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing"
   },
   {
     "id": "q054",
-    "category": "Intelligence artificielle",
-    "level": "expert",
-    "question": "Pourquoi évaluer un système RAG séparément de son modèle ?",
-    "answer": "Une mauvaise récupération de documents peut dégrader la réponse même si le modèle de langage est performant.",
-    "source": "https://www.nist.gov/itl/ai-risk-management-framework"
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "Pourquoi un écran tactile réagit-il à ton doigt ?",
+    "answer": "La plupart des smartphones détectent un petit changement électrique lorsque ton doigt touche l'écran. Ils calculent ainsi l'endroit touché.",
+    "source": "https://www.britannica.com/technology/touchscreen"
   }
 ]
