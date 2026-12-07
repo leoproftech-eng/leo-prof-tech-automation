@@ -196,5 +196,95 @@
     "Deux groupes avec un reste de un",
     "Un nombre toujours positif",
     "Un multiple obligatoire de trois"
+  ],
+  "q055": [
+    "Une instruction donnée à une IA",
+    "Un mot de passe",
+    "Un type de batterie"
+  ],
+  "q056": [
+    "Universal Serial Bus",
+    "United Signal Battery",
+    "Ultra Secure Browser"
+  ],
+  "q057": [
+    "Vérifier l'expéditeur et la demande",
+    "Faire confiance au logo",
+    "Cliquer pour vérifier"
+  ],
+  "q058": [
+    "Recherche de pages et génération de réponses",
+    "Aucune différence",
+    "Google fonctionne sans données"
+  ],
+  "q059": [
+    "Le processeur et la batterie dégagent de la chaleur",
+    "Le Wi-Fi produit de la lumière",
+    "L'écran absorbe Internet"
+  ],
+  "q060": [
+    "En apprenant les caractéristiques de la voix",
+    "En lisant uniquement le nom",
+    "En augmentant le volume"
+  ],
+  "q061": [
+    "En ajustant ses paramètres à partir d'exemples",
+    "En devinant sans données",
+    "En mémorisant un seul mot"
+  ],
+  "q062": [
+    "Créer une connexion chiffrée",
+    "Doubler la batterie",
+    "Supprimer tous les virus"
+  ],
+  "q063": [
+    "La 5G est une génération plus récente",
+    "La 5G est un câble",
+    "La 4G ne transporte que la voix"
+  ],
+  "q064": [
+    "Un robot est une machine physique",
+    "Toute IA possède des bras",
+    "Tous les robots utilisent une IA"
+  ],
+  "q065": [
+    "Une suite d'étapes pour une tâche",
+    "Un écran tactile",
+    "Un câble Internet"
+  ],
+  "q066": [
+    "En construisant des couches de matière",
+    "En imprimant uniquement sur papier",
+    "En projetant une ombre"
+  ],
+  "q067": [
+    "Oui, avec certains modèles locaux",
+    "Non, jamais",
+    "Uniquement avec un GPS"
+  ],
+  "q068": [
+    "Non, il faut aussi de bonnes habitudes",
+    "Oui, dans tous les cas",
+    "Oui, si le téléphone est neuf"
+  ],
+  "q069": [
+    "Un système qui enchaîne des actions vers un objectif",
+    "Un antivirus uniquement",
+    "Un écran intelligent"
+  ],
+  "q070": [
+    "Immersion virtuelle ou ajout au monde réel",
+    "Aucune différence",
+    "Deux types de batterie"
+  ],
+  "q071": [
+    "Rien ne prouve qu'elle les ressente",
+    "Oui, comme tout humain",
+    "Seulement la nuit"
+  ],
+  "q072": [
+    "Les traces de tes activités numériques",
+    "Une empreinte de doigt uniquement",
+    "Une panne de réseau"
   ]
 }
