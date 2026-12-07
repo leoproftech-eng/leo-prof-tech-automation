@@ -430,5 +430,149 @@
     "question": "Pourquoi un écran tactile réagit-il à ton doigt ?",
     "answer": "La plupart des smartphones détectent un petit changement électrique lorsque ton doigt touche l'écran. Ils calculent ainsi l'endroit touché.",
     "source": "https://www.britannica.com/technology/touchscreen"
+  },
+  {
+    "id": "q055",
+    "category": "IA",
+    "level": "débutant",
+    "question": "Qu'est-ce qu'un prompt ?",
+    "answer": "C'est une instruction donnée à une intelligence artificielle. Par exemple, demander de résumer un texte en trois phrases.",
+    "source": "https://www.ibm.com/think/topics/prompt-engineering"
+  },
+  {
+    "id": "q056",
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "Que signifie USB ?",
+    "answer": "USB signifie Universal Serial Bus. C'est une norme qui permet de connecter des appareils, de transférer des données et parfois de les alimenter.",
+    "source": "https://www.usb.org/"
+  },
+  {
+    "id": "q057",
+    "category": "Sécurité",
+    "level": "débutant",
+    "question": "Comment reconnaître un faux courriel ?",
+    "answer": "Vérifie l'adresse de l'expéditeur et méfie-toi des demandes urgentes ou inhabituelles. En cas de doute, contacte directement l'organisme.",
+    "source": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing"
+  },
+  {
+    "id": "q058",
+    "category": "IA",
+    "level": "débutant",
+    "question": "Quelle différence entre Google et ChatGPT ?",
+    "answer": "Un moteur de recherche retrouve principalement des pages sur le Web. Une IA conversationnelle génère des réponses. Certains outils combinent les deux.",
+    "source": "https://www.ibm.com/think/topics/generative-ai"
+  },
+  {
+    "id": "q059",
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "Pourquoi ton téléphone chauffe-t-il ?",
+    "answer": "Son processeur et sa batterie produisent de la chaleur, surtout pendant les jeux, la recharge ou les tâches exigeantes.",
+    "source": "https://support.apple.com/en-us/118431"
+  },
+  {
+    "id": "q060",
+    "category": "IA",
+    "level": "débutant",
+    "question": "Comment une IA peut-elle imiter une voix ?",
+    "answer": "Elle apprend des caractéristiques sonores à partir d'enregistrements, puis génère une nouvelle voix ressemblante. Vérifie toujours les demandes d'argent inattendues.",
+    "source": "https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes"
+  },
+  {
+    "id": "q061",
+    "category": "IA",
+    "level": "débutant",
+    "question": "Comment l'intelligence artificielle apprend-elle ?",
+    "answer": "De nombreux modèles apprennent en ajustant leurs paramètres à partir d'exemples. Ils repèrent ainsi des régularités dans les données.",
+    "source": "https://www.ibm.com/think/topics/machine-learning"
+  },
+  {
+    "id": "q062",
+    "category": "Internet",
+    "level": "débutant",
+    "question": "À quoi sert un VPN ?",
+    "answer": "Il crée une connexion chiffrée vers un autre réseau ou serveur. Il peut protéger une partie de tes communications, mais ne garantit pas l'anonymat.",
+    "source": "https://www.cloudflare.com/learning/access-management/what-is-a-vpn/"
+  },
+  {
+    "id": "q063",
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "Quelle différence entre la 4G et la 5G ?",
+    "answer": "La 5G est une génération plus récente de réseau mobile. Selon la couverture et l'équipement, elle peut offrir plus de débit et moins de délai.",
+    "source": "https://www.itu.int/"
+  },
+  {
+    "id": "q064",
+    "category": "IA",
+    "level": "débutant",
+    "question": "Un robot et une intelligence artificielle, est-ce pareil ?",
+    "answer": "Un robot est une machine physique. Une IA est un système informatique qui réalise certaines tâches intelligentes. Un robot peut fonctionner sans IA.",
+    "source": "https://www.ibm.com/think/topics/artificial-intelligence"
+  },
+  {
+    "id": "q065",
+    "category": "Culture numérique",
+    "level": "débutant",
+    "question": "Qu'est-ce qu'un algorithme ?",
+    "answer": "C'est une suite d'étapes pour accomplir une tâche. Une recette de cuisine est une bonne analogie : on suit des instructions dans un ordre précis.",
+    "source": "https://www.britannica.com/science/algorithm"
+  },
+  {
+    "id": "q066",
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "Comment fonctionne une imprimante 3D ?",
+    "answer": "Elle fabrique un objet à partir d'un modèle numérique, souvent en déposant ou solidifiant de la matière couche après couche.",
+    "source": "https://www.nist.gov/additive-manufacturing"
+  },
+  {
+    "id": "q067",
+    "category": "IA",
+    "level": "débutant",
+    "question": "Peut-on utiliser une IA sans Internet ?",
+    "answer": "Oui, certains modèles peuvent fonctionner directement sur un ordinateur ou un téléphone compatible, sans envoyer chaque demande vers un serveur.",
+    "source": "https://ai.google.dev/edge"
+  },
+  {
+    "id": "q068",
+    "category": "Sécurité",
+    "level": "débutant",
+    "question": "Un antivirus suffit-il pour être protégé ?",
+    "answer": "Non. Il faut aussi installer les mises à jour, utiliser des mots de passe uniques et rester vigilant face aux messages suspects.",
+    "source": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "q069",
+    "category": "IA",
+    "level": "débutant",
+    "question": "Qu'est-ce qu'un agent IA ?",
+    "answer": "C'est un système qui peut enchaîner des actions pour atteindre un objectif, par exemple rechercher des informations et préparer un document. Il faut contrôler ses actions importantes.",
+    "source": "https://www.ibm.com/think/topics/ai-agents"
+  },
+  {
+    "id": "q070",
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "Quelle différence entre réalité virtuelle et augmentée ?",
+    "answer": "La réalité virtuelle te plonge dans un environnement numérique. La réalité augmentée ajoute des éléments numériques à ce que tu vois du monde réel.",
+    "source": "https://www.britannica.com/technology/virtual-reality"
+  },
+  {
+    "id": "q071",
+    "category": "IA",
+    "level": "débutant",
+    "question": "L'IA ressent-elle vraiment des émotions ?",
+    "answer": "Elle peut produire des réponses qui ressemblent à des émotions humaines. Cela ne prouve pas qu'elle éprouve réellement ces émotions.",
+    "source": "https://www.ibm.com/think/topics/artificial-intelligence"
+  },
+  {
+    "id": "q072",
+    "category": "Culture numérique",
+    "level": "débutant",
+    "question": "Qu'est-ce qu'une empreinte numérique ?",
+    "answer": "Ce sont les traces laissées par tes activités numériques, comme des publications, des comptes ou certaines données de navigation.",
+    "source": "https://www.cnil.fr/"
   }
 ]
