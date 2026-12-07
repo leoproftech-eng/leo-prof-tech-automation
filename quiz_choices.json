@@ -108,94 +108,79 @@
     "Grâce à la vessie natatoire"
   ],
   "q019": [
-    "Sa rotation est synchrone avec son orbite",
-    "Elle ne tourne jamais sur elle-même",
-    "Elle tourne deux fois par orbite",
-    "La Terre ne tourne pas"
+    "Communication entre applications",
+    "Un type d’écran",
+    "Un mot de passe"
   ],
   "q020": [
-    "Des régions magnétiques peuvent s’aligner",
-    "Tous les métaux sont chargés négativement",
-    "Le fer fond à proximité de l’aimant",
-    "La gravité augmente autour de l’aimant"
+    "Trop de requêtes",
+    "Connexion réussie",
+    "Page imprimée"
   ],
   "q021": [
-    "Du magma remonte vers la surface",
-    "La pluie creuse directement le magma",
-    "Les nuages déposent de la lave",
-    "Les glaciers fabriquent du magma"
+    "Éviter de traiter deux fois une opération",
+    "Effacer les paiements",
+    "Changer le nom du client"
   ],
   "q022": [
-    "Pour la mémoire et la récupération",
-    "Pour arrêter définitivement la digestion",
-    "Pour remplacer l’oxygène",
-    "Pour supprimer le besoin de nourriture"
+    "La VM a son propre système invité",
+    "Les deux sont des écrans",
+    "Le conteneur exige toujours une VM"
   ],
   "q023": [
-    "Oui, une étoile alimentée par fusion",
-    "Non, une planète gazeuse",
-    "Non, un satellite naturel",
-    "Non, une comète très chaude"
+    "Répartir les requêtes",
+    "Changer les mots de passe",
+    "Imprimer les pages"
   ],
   "q024": [
-    "La lumière est déviée dans les gouttes",
-    "Les gouttes produisent des pigments",
-    "Les nuages émettent des lasers",
-    "Le vent sépare les molécules d’air"
+    "Perte de données et durée de rétablissement",
+    "Deux types de câble",
+    "Deux tailles d’écran"
   ],
   "q025": [
-    "Pour la nourriture et la reproduction",
-    "Pour éviter toute lumière solaire",
-    "Pour changer définitivement d’espèce",
-    "Pour suivre uniquement les phases lunaires"
+    "Limiter les risques si un mot de passe fuit",
+    "Accélérer les téléchargements",
+    "Éviter les mises à jour"
   ],
   "q026": [
-    "Court terme contre tendances longues",
-    "Le climat change chaque heure uniquement",
-    "La météo décrit uniquement les océans",
-    "Les deux désignent la même durée"
+    "Corriger des failles et bugs",
+    "Augmenter la taille physique",
+    "Changer de numéro"
   ],
   "q027": [
-    "Une grille de données codées",
-    "Une photo miniature du site",
-    "Un signal sonore invisible",
-    "Une antenne radio intégrée"
+    "Connexion chiffrée",
+    "Site forcément honnête",
+    "Site gratuit"
   ],
   "q028": [
-    "La réfraction de la lumière",
-    "La fusion du plastique",
-    "La dilatation de l’air",
-    "La réflexion sur un miroir métallique"
+    "Un faux lien peut voler des informations",
+    "Le SMS efface toujours les photos",
+    "Le SMS remplace le mot de passe"
   ],
   "q029": [
-    "Pour récolter nectar et pollen",
-    "Pour fabriquer les pétales",
-    "Pour manger les racines",
-    "Pour refroidir les fleurs"
+    "Non, seules certaines traces locales sont limitées",
+    "Oui, même pour le fournisseur",
+    "Oui, pour tous les sites"
   ],
   "q030": [
-    "Une unité de distance",
-    "Une unité de temps",
-    "Une unité de vitesse",
-    "Une unité de masse"
+    "Une image contenant des données codées",
+    "Un signal sonore",
+    "Un câble"
   ],
   "q031": [
-    "Un déplacement brutal de roches sur une faille",
-    "La rotation quotidienne seule",
-    "La pression des nuages",
-    "Les marées atmosphériques seules"
+    "Mémoire de travail et stockage durable",
+    "Deux écrans",
+    "Deux réseaux"
   ],
   "q032": [
-    "Transporter principalement l’oxygène",
-    "Produire les anticorps",
-    "Digérer les aliments",
-    "Fabriquer les os"
+    "Sur des serveurs distants",
+    "Dans les nuages du ciel",
+    "Dans la carte SIM uniquement"
   ],
   "q033": [
-    "Deux groupes entiers égaux sans reste",
-    "Deux groupes avec un reste de un",
-    "Un nombre toujours positif",
-    "Un multiple obligatoire de trois"
+    "Ne pas communiquer le code",
+    "Le publier",
+    "Le donner à tout appelant"
   ],
   "q055": [
     "Une instruction donnée à une IA",
@@ -233,9 +218,9 @@
     "En mémorisant un seul mot"
   ],
   "q062": [
-    "Créer une connexion chiffrée",
-    "Doubler la batterie",
-    "Supprimer tous les virus"
+    "Non, d’autres moyens permettent de t’identifier",
+    "Oui, toujours",
+    "Oui, même sur un compte connecté"
   ],
   "q063": [
     "La 5G est une génération plus récente",
@@ -286,5 +271,200 @@
     "Les traces de tes activités numériques",
     "Une empreinte de doigt uniquement",
     "Une panne de réseau"
+  ],
+  "q034": [
+    "En générant ou modifiant visage et voix",
+    "En changeant uniquement le volume",
+    "En branchant un câble"
+  ],
+  "q035": [
+    "Pour proposer des services liés au lieu",
+    "Pour recharger la batterie",
+    "Pour changer l’écran"
+  ],
+  "q036": [
+    "Distance et obstacles affaiblissent le signal",
+    "Le routeur change de numéro",
+    "La batterie change de couleur"
+  ],
+  "q037": [
+    "Non, le numéro peut être falsifié",
+    "Oui, toujours",
+    "Oui, si le numéro est court"
+  ],
+  "q038": [
+    "Avec des signaux comme le GPS",
+    "Avec la couleur de l’écran",
+    "Avec le volume sonore"
+  ],
+  "q039": [
+    "Non, certains sont utiles",
+    "Oui, tous sont des virus",
+    "Oui, ils détruisent les photos"
+  ],
+  "q040": [
+    "Il relance les logiciels et libère des ressources",
+    "Il répare tout matériel cassé",
+    "Il double le stockage"
+  ],
+  "q041": [
+    "Pour pouvoir les récupérer en cas de perte",
+    "Pour augmenter la luminosité",
+    "Pour rendre le téléphone étanche"
+  ],
+  "q042": [
+    "Afficher des sites et rechercher des pages",
+    "Deux types de câbles",
+    "Deux batteries"
+  ],
+  "q043": [
+    "Pour éviter de divulguer des données sensibles",
+    "Pour réduire le poids du téléphone",
+    "Pour accélérer le Wi-Fi"
+  ],
+  "q044": [
+    "Non, le Wi-Fi peut être réactivé",
+    "Oui, nécessairement",
+    "Il supprime les applications"
+  ],
+  "q045": [
+    "Par communication sans fil à courte distance",
+    "Par un appel vocal",
+    "Par un code imprimé obligatoire"
+  ],
+  "q046": [
+    "Les recommandations utilisent tes habitudes",
+    "Les vidéos sont choisies au hasard uniquement",
+    "Le téléphone lit toujours tes pensées"
+  ],
+  "q047": [
+    "Non, il peut présenter des risques",
+    "Oui, toujours",
+    "Seulement si le réseau est gratuit"
+  ],
+  "q048": [
+    "La batterie perd progressivement de sa capacité",
+    "L’écran devient plus grand",
+    "La carte SIM grossit"
+  ],
+  "q049": [
+    "Publicité, abonnements ou achats intégrés",
+    "Uniquement des dons",
+    "Elle ne rapporte jamais d’argent"
+  ],
+  "q050": [
+    "Non, il peut rester récupérable",
+    "Oui, toujours instantanément",
+    "Il devient un courriel"
+  ],
+  "q051": [
+    "Bluetooth pour proximité, Wi-Fi pour réseau",
+    "Deux types de batterie",
+    "Deux noms du même câble"
+  ],
+  "q052": [
+    "Pour empêcher de réfléchir et vérifier",
+    "Pour améliorer le Wi-Fi",
+    "Pour économiser la batterie"
+  ],
+  "q053": [
+    "Un fichier ajouté au courriel",
+    "Un mot de passe",
+    "Une adresse IP"
+  ],
+  "q054": [
+    "Il détecte le contact ou les variations électriques",
+    "Il lit les pensées",
+    "Il détecte uniquement le son"
+  ],
+  "q073": [
+    "Le moteur devient générateur",
+    "Les pneus créent du carburant",
+    "Les freins produisent du Wi-Fi"
+  ],
+  "q074": [
+    "Ils relaient des signaux",
+    "Ils créent des câbles sous terre",
+    "Ils utilisent uniquement le Bluetooth"
+  ],
+  "q075": [
+    "Des capteurs et logiciels",
+    "Un microphone seulement",
+    "La couleur des pneus"
+  ],
+  "q076": [
+    "Avec des panneaux solaires",
+    "Avec une prise débranchée",
+    "Avec du Wi-Fi"
+  ],
+  "q077": [
+    "Plus d’énergie et meilleure durée de vie",
+    "Écrans plus larges",
+    "Plus de notifications"
+  ],
+  "q078": [
+    "Surveiller ou entretenir les cultures",
+    "Changer les saisons",
+    "Créer la pluie à volonté"
+  ],
+  "q079": [
+    "Observer une zone difficile d’accès",
+    "Remplacer tous les secouristes",
+    "Faire disparaître les obstacles"
+  ],
+  "q080": [
+    "Avec une pompe à chaleur géothermique",
+    "Avec une antenne Wi-Fi",
+    "Avec un écran tactile"
+  ],
+  "q081": [
+    "En adaptant le fonctionnement aux besoins",
+    "En laissant tout allumé",
+    "En augmentant toujours la température"
+  ],
+  "q082": [
+    "Non, d’autres facteurs comptent",
+    "Oui, toujours",
+    "Seulement pour les vidéos"
+  ],
+  "q083": [
+    "Pas forcément",
+    "Oui, deux fois plus vite",
+    "Non, il bloque toute recharge"
+  ],
+  "q084": [
+    "Oui, pour déterminer la position",
+    "Non, jamais",
+    "Seulement avec le Bluetooth"
+  ],
+  "q085": [
+    "Un capteur de lumière",
+    "Un capteur de pluie",
+    "Un haut-parleur"
+  ],
+  "q086": [
+    "Il compare des caractéristiques du visage",
+    "Il lit ton nom dans les contacts",
+    "Il reconnaît ta sonnerie"
+  ],
+  "q087": [
+    "Les applications et fichiers temporaires",
+    "La carte SIM grossit",
+    "Le Wi-Fi remplit l’écran"
+  ],
+  "q088": [
+    "Des capteurs et une commande",
+    "La couleur des portes",
+    "Le son des pas"
+  ],
+  "q089": [
+    "Des particules d’encre électronique",
+    "Un projecteur laser permanent",
+    "Une imprimante à papier"
+  ],
+  "q090": [
+    "Limiter l’accès aux données",
+    "Augmenter le stockage",
+    "Améliorer la caméra"
   ]
 }
