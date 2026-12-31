@@ -646,5 +646,293 @@
     "question": "Comment les maisons intelligentes économisent-elles de l’énergie ?",
     "answer": "Des thermostats et appareils programmables peuvent ajuster leur fonctionnement selon les besoins, par exemple réduire le chauffage en cas d’absence.",
     "source": "https://www.energy.gov/"
+  },
+  {
+    "id": "q091",
+    "category": "Sciences",
+    "level": "débutant",
+    "question": "Pourquoi une flaque disparaît-elle après la pluie ?",
+    "answer": "Une partie de l’eau s’évapore : elle passe de l’état liquide à l’état gazeux et rejoint l’air.",
+    "source": "https://water.usgs.gov/edu/watercycle-kids-beg.html"
+  },
+  {
+    "id": "q092",
+    "category": "Sciences",
+    "level": "débutant",
+    "question": "Pourquoi des gouttes se forment-elles sur un verre froid ?",
+    "answer": "La vapeur d’eau de l’air se refroidit contre le verre et se condense en gouttelettes à sa surface.",
+    "source": "https://water.usgs.gov/edu/watercycle-kids-beg.html"
+  },
+  {
+    "id": "q093",
+    "category": "Sciences",
+    "level": "débutant",
+    "question": "De quoi sont faits les nuages ?",
+    "answer": "La plupart des nuages sont formés de minuscules gouttelettes d’eau, de cristaux de glace ou des deux.",
+    "source": "https://water.usgs.gov/edu/watercycle-kids-beg.html"
+  },
+  {
+    "id": "q094",
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "Pourquoi les ordinateurs utilisent-ils des zéros et des uns ?",
+    "answer": "Le système binaire permet de représenter des informations à l’aide de deux états, faciles à distinguer dans des circuits électroniques.",
+    "source": "https://www.computerhistory.org/"
+  },
+  {
+    "id": "q095",
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "À quoi sert la mémoire vive d’un ordinateur ?",
+    "answer": "La mémoire vive, ou RAM, contient temporairement les données et instructions dont l’ordinateur a besoin pendant son fonctionnement.",
+    "source": "https://www.computerhistory.org/"
+  },
+  {
+    "id": "q096",
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "Quelle différence entre un disque dur et un SSD ?",
+    "answer": "Un disque dur classique contient des plateaux et des pièces mobiles. Un SSD utilise une mémoire électronique, sans pièces mécaniques mobiles.",
+    "source": "https://www.computerhistory.org/"
+  },
+  {
+    "id": "q097",
+    "category": "Corps humain",
+    "level": "débutant",
+    "question": "Pourquoi avons-nous des articulations ?",
+    "answer": "Les articulations relient les os. Certaines permettent des mouvements, comme le genou qui aide la jambe à se plier.",
+    "source": "https://openstax.org/details/books/anatomy-and-physiology-2e"
+  },
+  {
+    "id": "q098",
+    "category": "Corps humain",
+    "level": "débutant",
+    "question": "Quel est le rôle des globules rouges ?",
+    "answer": "Les globules rouges contiennent de l’hémoglobine, une protéine qui transporte principalement l’oxygène vers les tissus.",
+    "source": "https://openstax.org/details/books/anatomy-and-physiology-2e"
+  },
+  {
+    "id": "q099",
+    "category": "Corps humain",
+    "level": "débutant",
+    "question": "Pourquoi avons-nous besoin de salive pour manger ?",
+    "answer": "Elle humidifie les aliments et facilite leur passage. Elle contient aussi des enzymes qui commencent la digestion de certains glucides.",
+    "source": "https://openstax.org/details/books/anatomy-and-physiology-2e"
+  },
+  {
+    "id": "q100",
+    "category": "Géographie",
+    "level": "débutant",
+    "question": "Qu’est-ce qu’une péninsule ?",
+    "answer": "C’est une étendue de terre entourée d’eau sur une grande partie de ses côtés, mais reliée à un territoire plus vaste.",
+    "source": "https://www.nationalgeographic.org/"
+  },
+  {
+    "id": "q101",
+    "category": "Géographie",
+    "level": "débutant",
+    "question": "Quelle différence entre latitude et longitude ?",
+    "answer": "La latitude indique la position au nord ou au sud de l’équateur. La longitude situe un lieu à l’est ou à l’ouest d’un méridien de référence.",
+    "source": "https://www.nationalgeographic.org/"
+  },
+  {
+    "id": "q102",
+    "category": "Géographie",
+    "level": "débutant",
+    "question": "Pourquoi une carte du monde déforme-t-elle les continents ?",
+    "answer": "La Terre est presque sphérique. Représenter sa surface sur une feuille plane oblige à modifier certaines formes, distances ou superficies.",
+    "source": "https://www.nationalgeographic.org/"
+  },
+  {
+    "id": "q103",
+    "category": "Espace",
+    "level": "débutant",
+    "question": "Quelle est la plus grande planète du système solaire ?",
+    "answer": "Jupiter est la plus grande des huit planètes. Elle est beaucoup plus massive que la Terre et composée principalement de gaz.",
+    "source": "https://science.nasa.gov/solar-system/planets/"
+  },
+  {
+    "id": "q104",
+    "category": "Espace",
+    "level": "débutant",
+    "question": "Pourquoi les anneaux de Saturne brillent-ils ?",
+    "answer": "Ils contiennent d’innombrables particules, principalement de glace, qui réfléchissent la lumière du Soleil.",
+    "source": "https://science.nasa.gov/solar-system/planets/"
+  },
+  {
+    "id": "q105",
+    "category": "Espace",
+    "level": "débutant",
+    "question": "Pourquoi Mars paraît-elle rouge ?",
+    "answer": "À sa surface, des matériaux riches en fer se sont oxydés. Cette poussière colore la planète en rouge et en orange.",
+    "source": "https://science.nasa.gov/solar-system/planets/"
+  },
+  {
+    "id": "q106",
+    "category": "Curiosités",
+    "level": "débutant",
+    "question": "Pourquoi un crayon paraît-il plié dans un verre d’eau ?",
+    "answer": "La lumière change de direction lorsqu’elle passe de l’eau à l’air. Ce phénomène, appelé réfraction, déplace l’image apparente du crayon.",
+    "source": "https://openstax.org/details/books/college-physics-2e"
+  },
+  {
+    "id": "q107",
+    "category": "Curiosités",
+    "level": "débutant",
+    "question": "Pourquoi entend-on un écho dans certaines pièces ?",
+    "answer": "Le son se réfléchit sur une surface éloignée et revient jusqu’à notre oreille avec un léger retard.",
+    "source": "https://openstax.org/details/books/college-physics-2e"
+  },
+  {
+    "id": "q108",
+    "category": "Curiosités",
+    "level": "débutant",
+    "question": "Pourquoi une loupe agrandit-elle les objets ?",
+    "answer": "Sa lentille dévie les rayons lumineux. Lorsqu’on place l’objet à la bonne distance, elle forme une image apparente agrandie.",
+    "source": "https://openstax.org/details/books/college-physics-2e"
+  },
+  {
+    "id": "q109",
+    "category": "Sciences",
+    "level": "débutant",
+    "question": "Pourquoi un objet sombre chauffe-t-il souvent plus au soleil ?",
+    "answer": "Une surface sombre absorbe généralement une plus grande partie de la lumière reçue. Une partie de cette énergie devient de la chaleur.",
+    "source": "https://openstax.org/details/books/college-physics-2e"
+  },
+  {
+    "id": "q110",
+    "category": "Sciences",
+    "level": "débutant",
+    "question": "Pourquoi un ballon gonflé pousse-t-il ses parois ?",
+    "answer": "Les molécules d’air se déplacent et heurtent les parois. Leurs nombreux chocs produisent la pression du gaz.",
+    "source": "https://openstax.org/details/books/college-physics-2e"
+  },
+  {
+    "id": "q111",
+    "category": "Sciences",
+    "level": "débutant",
+    "question": "Pourquoi une balance indique-t-elle un poids différent sur la Lune ?",
+    "answer": "La gravité lunaire est plus faible que sur Terre. La masse reste la même, mais la force de gravité exercée sur toi diminue.",
+    "source": "https://openstax.org/details/books/college-physics-2e"
+  },
+  {
+    "id": "q112",
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "Qu’est-ce qu’un pixel sur une image numérique ?",
+    "answer": "Un pixel est un petit élément d’image associé à une couleur ou une luminosité. Beaucoup de pixels forment ensemble une image.",
+    "source": "https://www.computerhistory.org/"
+  },
+  {
+    "id": "q113",
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "Pourquoi compresse-t-on des fichiers numériques ?",
+    "answer": "La compression réduit la quantité de données nécessaire au stockage ou au transfert. Certaines méthodes conservent exactement le contenu original.",
+    "source": "https://www.computerhistory.org/"
+  },
+  {
+    "id": "q114",
+    "category": "Technologie",
+    "level": "débutant",
+    "question": "À quoi sert un capteur de température électronique ?",
+    "answer": "Il transforme une variation de température en signal mesurable, que l’appareil peut interpréter pour afficher ou réguler la température.",
+    "source": "https://www.computerhistory.org/"
+  },
+  {
+    "id": "q115",
+    "category": "Corps humain",
+    "level": "débutant",
+    "question": "Pourquoi l’iris peut-il changer la taille de la pupille ?",
+    "answer": "Les muscles de l’iris ajustent l’ouverture de la pupille afin de moduler la quantité de lumière qui entre dans l’œil.",
+    "source": "https://openstax.org/details/books/anatomy-and-physiology-2e"
+  },
+  {
+    "id": "q116",
+    "category": "Corps humain",
+    "level": "débutant",
+    "question": "Quel rôle joue le diaphragme dans la respiration ?",
+    "answer": "Lorsque ce muscle se contracte, il s’abaisse. Le volume de la cage thoracique augmente et l’air entre dans les poumons.",
+    "source": "https://openstax.org/details/books/anatomy-and-physiology-2e"
+  },
+  {
+    "id": "q117",
+    "category": "Corps humain",
+    "level": "débutant",
+    "question": "À quoi sert l’émail des dents ?",
+    "answer": "L’émail est une couche externe très minéralisée qui aide à protéger la dent contre l’usure.",
+    "source": "https://openstax.org/details/books/anatomy-and-physiology-2e"
+  },
+  {
+    "id": "q118",
+    "category": "Géographie",
+    "level": "débutant",
+    "question": "Qu’est-ce qu’un archipel ?",
+    "answer": "Un archipel est un ensemble d’îles relativement proches les unes des autres, comme les îles qui composent Hawaï.",
+    "source": "https://www.nationalgeographic.org/"
+  },
+  {
+    "id": "q119",
+    "category": "Géographie",
+    "level": "débutant",
+    "question": "Quelle est la différence entre un fleuve et une rivière ?",
+    "answer": "Dans l’usage géographique français, un fleuve se jette dans une mer ou un océan, tandis qu’une rivière rejoint souvent un autre cours d’eau.",
+    "source": "https://www.nationalgeographic.org/"
+  },
+  {
+    "id": "q120",
+    "category": "Géographie",
+    "level": "débutant",
+    "question": "À quoi servent les courbes de niveau sur une carte ?",
+    "answer": "Chaque courbe relie des points de même altitude. Des courbes rapprochées indiquent généralement une pente plus forte.",
+    "source": "https://www.nationalgeographic.org/"
+  },
+  {
+    "id": "q121",
+    "category": "Espace",
+    "level": "débutant",
+    "question": "Pourquoi le Soleil brille-t-il ?",
+    "answer": "Dans son cœur, des noyaux d’hydrogène fusionnent pour former de l’hélium. Cette fusion libère de l’énergie, dont une partie devient la lumière reçue sur Terre.",
+    "source": "https://science.nasa.gov/solar-system/solar-system-facts/"
+  },
+  {
+    "id": "q122",
+    "category": "Espace",
+    "level": "débutant",
+    "question": "Quelle différence entre une étoile et une planète ?",
+    "answer": "Une étoile produit de l’énergie grâce à des processus internes comme la fusion. Une planète telle que la Terre émet surtout de la chaleur et réfléchit la lumière reçue.",
+    "source": "https://science.nasa.gov/solar-system/solar-system-facts/"
+  },
+  {
+    "id": "q123",
+    "category": "Espace",
+    "level": "débutant",
+    "question": "Qu’est-ce qu’une comète ?",
+    "answer": "C’est un petit corps riche en glace, poussière et roches. En s’approchant du Soleil, elle peut former une chevelure et des queues.",
+    "source": "https://science.nasa.gov/solar-system/solar-system-facts/"
+  },
+  {
+    "id": "q124",
+    "category": "Curiosités",
+    "level": "débutant",
+    "question": "Pourquoi une ventouse colle-t-elle à une vitre ?",
+    "answer": "En pressant la ventouse, on chasse une partie de l’air sous elle. La pression de l’air extérieur aide alors à la maintenir contre la vitre.",
+    "source": "https://openstax.org/details/books/college-physics-2e"
+  },
+  {
+    "id": "q125",
+    "category": "Curiosités",
+    "level": "débutant",
+    "question": "Pourquoi le métal paraît-il plus froid que le bois à température égale ?",
+    "answer": "Le métal conduit généralement mieux la chaleur que le bois. Il absorbe donc la chaleur de ta main plus rapidement et donne une sensation de froid.",
+    "source": "https://openstax.org/details/books/college-physics-2e"
+  },
+  {
+    "id": "q126",
+    "category": "Curiosités",
+    "level": "débutant",
+    "question": "Pourquoi des bulles de savon prennent-elles une forme ronde ?",
+    "answer": "La tension superficielle tend à réduire la surface de la pellicule. Une sphère est la forme qui minimise la surface pour un volume donné.",
+    "source": "https://openstax.org/details/books/college-physics-2e"
   }
 ]
