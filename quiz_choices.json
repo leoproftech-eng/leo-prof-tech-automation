@@ -110,62 +110,74 @@
   "q019": [
     "Communication entre applications",
     "Un type d’écran",
-    "Un mot de passe"
+    "Un mot de passe",
+    "Un format de photo"
   ],
   "q020": [
     "Trop de requêtes",
     "Connexion réussie",
-    "Page imprimée"
+    "Page imprimée",
+    "Fichier introuvable"
   ],
   "q021": [
     "Éviter de traiter deux fois une opération",
     "Effacer les paiements",
-    "Changer le nom du client"
+    "Changer le nom du client",
+    "Augmenter la résolution des images"
   ],
   "q022": [
     "La VM a son propre système invité",
     "Les deux sont des écrans",
-    "Le conteneur exige toujours une VM"
+    "Le conteneur exige toujours une VM",
+    "Une VM ne peut pas exécuter de logiciels"
   ],
   "q023": [
     "Répartir les requêtes",
     "Changer les mots de passe",
-    "Imprimer les pages"
+    "Imprimer les pages",
+    "Compresser les vidéos"
   ],
   "q024": [
     "Perte de données et durée de rétablissement",
     "Deux types de câble",
-    "Deux tailles d’écran"
+    "Deux tailles d’écran",
+    "Deux protocoles de messagerie"
   ],
   "q025": [
     "Limiter les risques si un mot de passe fuit",
     "Accélérer les téléchargements",
-    "Éviter les mises à jour"
+    "Éviter les mises à jour",
+    "Se connecter sans identifiant"
   ],
   "q026": [
     "Corriger des failles et bugs",
     "Augmenter la taille physique",
-    "Changer de numéro"
+    "Changer de numéro",
+    "Supprimer le besoin de recharge"
   ],
   "q027": [
     "Connexion chiffrée",
     "Site forcément honnête",
-    "Site gratuit"
+    "Site gratuit",
+    "Site garanti sans erreur"
   ],
   "q028": [
     "Un faux lien peut voler des informations",
     "Le SMS efface toujours les photos",
-    "Le SMS remplace le mot de passe"
+    "Le SMS remplace le mot de passe",
+    "Tout SMS de livraison est un virus"
   ],
   "q029": [
     "Non, seules certaines traces locales sont limitées",
     "Oui, même pour le fournisseur",
-    "Oui, pour tous les sites"
+    "Oui, pour tous les sites",
+    "Oui, même en se connectant à son compte"
   ],
   "q030": [
     "Une image contenant des données codées",
     "Un signal sonore",
-    "Un câble"
+    "Un câble",
+    "Une image nécessairement décorative"
   ],
   "q031": [
     "Mémoire de travail et stockage durable",
@@ -180,57 +192,68 @@
   "q033": [
     "Ne pas communiquer le code",
     "Le publier",
-    "Le donner à tout appelant"
+    "Le donner à tout appelant",
+    "Le transmettre sur les réseaux sociaux"
   ],
   "q055": [
     "Une instruction donnée à une IA",
     "Un mot de passe",
-    "Un type de batterie"
+    "Un type de batterie",
+    "Un format de vidéo"
   ],
   "q056": [
     "Universal Serial Bus",
     "United Signal Battery",
-    "Ultra Secure Browser"
+    "Ultra Secure Browser",
+    "Universal Screen Button"
   ],
   "q057": [
     "Vérifier l'expéditeur et la demande",
     "Faire confiance au logo",
-    "Cliquer pour vérifier"
+    "Cliquer pour vérifier",
+    "Se fier uniquement aux couleurs"
   ],
   "q058": [
     "Recherche de pages et génération de réponses",
     "Aucune différence",
-    "Google fonctionne sans données"
+    "Google fonctionne sans données",
+    "Deux logiciels de montage vidéo"
   ],
   "q059": [
     "Le processeur et la batterie dégagent de la chaleur",
     "Le Wi-Fi produit de la lumière",
-    "L'écran absorbe Internet"
+    "L'écran absorbe Internet",
+    "La carte SIM produit du feu"
   ],
   "q060": [
     "En apprenant les caractéristiques de la voix",
     "En lisant uniquement le nom",
-    "En augmentant le volume"
+    "En augmentant le volume",
+    "En répétant la même note"
   ],
   "q061": [
     "En ajustant ses paramètres à partir d'exemples",
     "En devinant sans données",
-    "En mémorisant un seul mot"
+    "En mémorisant un seul mot",
+    "En remplaçant le processeur"
   ],
   "q062": [
     "Non, d’autres moyens permettent de t’identifier",
     "Oui, toujours",
-    "Oui, même sur un compte connecté"
+    "Oui, même sur un compte connecté",
+    "Oui, même si tu donnes ton identité"
   ],
   "q063": [
     "La 5G est une génération plus récente",
     "La 5G est un câble",
-    "La 4G ne transporte que la voix"
+    "La 4G ne transporte que la voix",
+    "La 5G est un format audio"
   ],
   "q064": [
     "Un robot est une machine physique",
     "Toute IA possède des bras",
-    "Tous les robots utilisent une IA"
+    "Tous les robots utilisent une IA",
+    "Un robot est toujours un logiciel invisible"
   ],
   "q065": [
     "Une suite d'étapes pour une tâche",
@@ -240,17 +263,20 @@
   "q066": [
     "En construisant des couches de matière",
     "En imprimant uniquement sur papier",
-    "En projetant une ombre"
+    "En projetant une ombre",
+    "En découpant uniquement du papier"
   ],
   "q067": [
     "Oui, avec certains modèles locaux",
     "Non, jamais",
-    "Uniquement avec un GPS"
+    "Uniquement avec un GPS",
+    "Uniquement avec une carte SIM"
   ],
   "q068": [
     "Non, il faut aussi de bonnes habitudes",
     "Oui, dans tous les cas",
-    "Oui, si le téléphone est neuf"
+    "Oui, si le téléphone est neuf",
+    "Oui, sans aucune mise à jour"
   ],
   "q069": [
     "Un système qui enchaîne des actions vers un objectif",
@@ -260,27 +286,32 @@
   "q070": [
     "Immersion virtuelle ou ajout au monde réel",
     "Aucune différence",
-    "Deux types de batterie"
+    "Deux types de batterie",
+    "Deux types de mot de passe"
   ],
   "q071": [
     "Rien ne prouve qu'elle les ressente",
     "Oui, comme tout humain",
-    "Seulement la nuit"
+    "Seulement la nuit",
+    "Uniquement en mode avion"
   ],
   "q072": [
     "Les traces de tes activités numériques",
     "Une empreinte de doigt uniquement",
-    "Une panne de réseau"
+    "Une panne de réseau",
+    "Une taille d'écran"
   ],
   "q034": [
     "En générant ou modifiant visage et voix",
     "En changeant uniquement le volume",
-    "En branchant un câble"
+    "En branchant un câble",
+    "En compressant simplement le fichier"
   ],
   "q035": [
     "Pour proposer des services liés au lieu",
     "Pour recharger la batterie",
-    "Pour changer l’écran"
+    "Pour changer l’écran",
+    "Pour agrandir le stockage"
   ],
   "q036": [
     "Distance et obstacles affaiblissent le signal",
@@ -290,27 +321,32 @@
   "q037": [
     "Non, le numéro peut être falsifié",
     "Oui, toujours",
-    "Oui, si le numéro est court"
+    "Oui, si le numéro est court",
+    "Oui, si le nom de la banque apparaît"
   ],
   "q038": [
     "Avec des signaux comme le GPS",
     "Avec la couleur de l’écran",
-    "Avec le volume sonore"
+    "Avec le volume sonore",
+    "Grâce au niveau de la batterie seul"
   ],
   "q039": [
     "Non, certains sont utiles",
     "Oui, tous sont des virus",
-    "Oui, ils détruisent les photos"
+    "Oui, ils détruisent les photos",
+    "Ils sont tous des logiciels espions"
   ],
   "q040": [
     "Il relance les logiciels et libère des ressources",
     "Il répare tout matériel cassé",
-    "Il double le stockage"
+    "Il double le stockage",
+    "Il agrandit la mémoire physique"
   ],
   "q041": [
     "Pour pouvoir les récupérer en cas de perte",
     "Pour augmenter la luminosité",
-    "Pour rendre le téléphone étanche"
+    "Pour rendre le téléphone étanche",
+    "Pour modifier le nombre de pixels"
   ],
   "q042": [
     "Afficher des sites et rechercher des pages",
@@ -320,52 +356,62 @@
   "q043": [
     "Pour éviter de divulguer des données sensibles",
     "Pour réduire le poids du téléphone",
-    "Pour accélérer le Wi-Fi"
+    "Pour accélérer le Wi-Fi",
+    "Pour changer la résolution"
   ],
   "q044": [
     "Non, le Wi-Fi peut être réactivé",
     "Oui, nécessairement",
-    "Il supprime les applications"
+    "Il supprime les applications",
+    "Il efface les contacts"
   ],
   "q045": [
     "Par communication sans fil à courte distance",
     "Par un appel vocal",
-    "Par un code imprimé obligatoire"
+    "Par un code imprimé obligatoire",
+    "Par un rayon laser"
   ],
   "q046": [
     "Les recommandations utilisent tes habitudes",
     "Les vidéos sont choisies au hasard uniquement",
-    "Le téléphone lit toujours tes pensées"
+    "Le téléphone lit toujours tes pensées",
+    "La batterie choisit les vidéos"
   ],
   "q047": [
     "Non, il peut présenter des risques",
     "Oui, toujours",
-    "Seulement si le réseau est gratuit"
+    "Seulement si le réseau est gratuit",
+    "Oui, dès qu'il a un nom"
   ],
   "q048": [
     "La batterie perd progressivement de sa capacité",
     "L’écran devient plus grand",
-    "La carte SIM grossit"
+    "La carte SIM grossit",
+    "Le chargeur devient plus lourd"
   ],
   "q049": [
     "Publicité, abonnements ou achats intégrés",
     "Uniquement des dons",
-    "Elle ne rapporte jamais d’argent"
+    "Elle ne rapporte jamais d’argent",
+    "Uniquement en vendant des ordinateurs"
   ],
   "q050": [
     "Non, il peut rester récupérable",
     "Oui, toujours instantanément",
-    "Il devient un courriel"
+    "Il devient un courriel",
+    "Il est toujours envoyé à un serveur"
   ],
   "q051": [
     "Bluetooth pour proximité, Wi-Fi pour réseau",
     "Deux types de batterie",
-    "Deux noms du même câble"
+    "Deux noms du même câble",
+    "Deux formats de document"
   ],
   "q052": [
     "Pour empêcher de réfléchir et vérifier",
     "Pour améliorer le Wi-Fi",
-    "Pour économiser la batterie"
+    "Pour économiser la batterie",
+    "Pour éviter les fautes de frappe"
   ],
   "q053": [
     "Un fichier ajouté au courriel",
@@ -375,82 +421,98 @@
   "q054": [
     "Il détecte le contact ou les variations électriques",
     "Il lit les pensées",
-    "Il détecte uniquement le son"
+    "Il détecte uniquement le son",
+    "Il ne détecte que la chaleur"
   ],
   "q073": [
     "Le moteur devient générateur",
     "Les pneus créent du carburant",
-    "Les freins produisent du Wi-Fi"
+    "Les freins produisent du Wi-Fi",
+    "La batterie se recharge grâce au klaxon"
   ],
   "q074": [
     "Ils relaient des signaux",
     "Ils créent des câbles sous terre",
-    "Ils utilisent uniquement le Bluetooth"
+    "Ils utilisent uniquement le Bluetooth",
+    "Ils refroidissent les antennes"
   ],
   "q075": [
     "Des capteurs et logiciels",
     "Un microphone seulement",
-    "La couleur des pneus"
+    "La couleur des pneus",
+    "Un lecteur de carte bancaire"
   ],
   "q076": [
     "Avec des panneaux solaires",
     "Avec une prise débranchée",
-    "Avec du Wi-Fi"
+    "Avec du Wi-Fi",
+    "Avec un interrupteur seul"
   ],
   "q077": [
     "Plus d’énergie et meilleure durée de vie",
     "Écrans plus larges",
-    "Plus de notifications"
+    "Plus de notifications",
+    "Des claviers plus rapides"
   ],
   "q078": [
     "Surveiller ou entretenir les cultures",
     "Changer les saisons",
-    "Créer la pluie à volonté"
+    "Créer la pluie à volonté",
+    "Faire pousser des plantes sans ressources"
   ],
   "q079": [
     "Observer une zone difficile d’accès",
     "Remplacer tous les secouristes",
-    "Faire disparaître les obstacles"
+    "Faire disparaître les obstacles",
+    "Éteindre automatiquement tout incendie"
   ],
   "q080": [
     "Avec une pompe à chaleur géothermique",
     "Avec une antenne Wi-Fi",
-    "Avec un écran tactile"
+    "Avec un écran tactile",
+    "Avec une batterie de téléphone seule"
   ],
   "q081": [
     "En adaptant le fonctionnement aux besoins",
     "En laissant tout allumé",
-    "En augmentant toujours la température"
+    "En augmentant toujours la température",
+    "En ignorant tous les capteurs"
   ],
   "q082": [
     "Non, d’autres facteurs comptent",
     "Oui, toujours",
-    "Seulement pour les vidéos"
+    "Seulement pour les vidéos",
+    "Oui, indépendamment de l'objectif"
   ],
   "q083": [
     "Pas forcément",
     "Oui, deux fois plus vite",
-    "Non, il bloque toute recharge"
+    "Non, il bloque toute recharge",
+    "Oui, exactement trois fois plus vite"
   ],
   "q084": [
     "Oui, pour déterminer la position",
     "Non, jamais",
-    "Seulement avec le Bluetooth"
+    "Seulement avec le Bluetooth",
+    "Uniquement avec un câble USB"
   ],
   "q085": [
     "Un capteur de lumière",
     "Un capteur de pluie",
-    "Un haut-parleur"
+    "Un haut-parleur",
+    "Un lecteur de carte SIM"
   ],
   "q086": [
     "Il compare des caractéristiques du visage",
     "Il lit ton nom dans les contacts",
-    "Il reconnaît ta sonnerie"
+    "Il reconnaît ta sonnerie",
+    "Il lit le modèle du téléphone"
   ],
   "q087": [
     "Les applications et fichiers temporaires",
     "La carte SIM grossit",
-    "Le Wi-Fi remplit l’écran"
+    "Le Wi-Fi remplit l’écran",
+    "Le volume sonore occupe tout le stockage"
   ],
   "q088": [
     "Des capteurs et une commande",
@@ -465,186 +527,223 @@
   "q090": [
     "Limiter l’accès aux données",
     "Augmenter le stockage",
-    "Améliorer la caméra"
+    "Améliorer la caméra",
+    "Pour accélérer le GPS"
   ],
   "q091": [
     "Elle s’évapore",
     "Elle devient du sable",
-    "Elle se transforme en pierre"
+    "Elle se transforme en pierre",
+    "Elle se transforme en sel"
   ],
   "q092": [
     "La vapeur se condense",
     "Le verre produit de l’eau",
-    "L’eau traverse le verre"
+    "L’eau traverse le verre",
+    "Le verre fond lentement"
   ],
   "q093": [
     "Gouttelettes ou cristaux de glace",
     "De la fumée uniquement",
-    "Du coton"
+    "Du coton",
+    "Des grains de sable uniquement"
   ],
   "q094": [
     "Pour coder deux états",
     "Pour supprimer tous les nombres",
-    "Pour économiser le clavier"
+    "Pour économiser le clavier",
+    "Pour rendre l'écran plus lumineux"
   ],
   "q095": [
     "Stocker temporairement les données actives",
     "Imprimer des documents",
-    "Connecter un écran"
+    "Connecter un écran",
+    "Remplacer définitivement le stockage"
   ],
   "q096": [
     "Le SSD utilise une mémoire électronique",
     "Le SSD ne stocke rien",
-    "Le disque dur est toujours plus petit"
+    "Le disque dur est toujours plus petit",
+    "Le SSD utilise des disques rotatifs"
   ],
   "q097": [
     "Relier les os et permettre certains mouvements",
     "Fabriquer les cheveux",
-    "Transporter l’air"
+    "Transporter l’air",
+    "Produire les globules rouges"
   ],
   "q098": [
     "Transporter l’oxygène",
     "Décomposer les aliments",
-    "Commander les muscles"
+    "Commander les muscles",
+    "Transporter les signaux nerveux"
   ],
   "q099": [
     "Humidifier et commencer la digestion",
     "Transformer les dents en os",
-    "Remplacer les poumons"
+    "Remplacer les poumons",
+    "Fabriquer les globules rouges"
   ],
   "q100": [
     "Une terre presque entourée d’eau",
     "Une montagne sous la mer",
-    "Un lac sans rivière"
+    "Un lac sans rivière",
+    "Une île complètement entourée d'eau"
   ],
   "q101": [
     "Nord-sud et est-ouest",
     "Altitude et profondeur",
-    "Température et humidité"
+    "Température et humidité",
+    "Vitesse et distance"
   ],
   "q102": [
     "Une sphère ne s’aplatit pas sans déformation",
     "La Terre change de taille chaque jour",
-    "Les océans effacent les cartes"
+    "Les océans effacent les cartes",
+    "Le papier attire les continents"
   ],
   "q103": [
     "Jupiter",
     "Mars",
-    "Mercure"
+    "Mercure",
+    "Vénus"
   ],
   "q104": [
     "Ils réfléchissent la lumière du Soleil",
     "Ils sont faits de flammes",
-    "Ils produisent leur propre électricité"
+    "Ils produisent leur propre électricité",
+    "Ils émettent des lasers"
   ],
   "q105": [
     "Des matériaux riches en fer oxydé",
     "Des océans de peinture",
-    "Des arbres rouges"
+    "Des arbres rouges",
+    "Une atmosphère entièrement rouge"
   ],
   "q106": [
     "La réfraction de la lumière",
     "Le crayon fond",
-    "Le verre attire le crayon"
+    "Le verre attire le crayon",
+    "La réflexion du son"
   ],
   "q107": [
     "Le son se réfléchit",
     "L’air cesse de vibrer",
-    "Les murs fabriquent des mots"
+    "Les murs fabriquent des mots",
+    "La réfraction de la lumière"
   ],
   "q108": [
     "La lentille dévie la lumière",
     "Elle gonfle réellement l’objet",
-    "Elle augmente la masse"
+    "Elle augmente la masse",
+    "Elle rétrécit la distance réelle"
   ],
   "q109": [
     "Elle absorbe davantage de lumière",
     "Elle crée des rayons solaires",
-    "Elle bloque toute chaleur"
+    "Elle bloque toute chaleur",
+    "Il réfléchit toute la lumière"
   ],
   "q110": [
     "Les molécules exercent une pression",
     "L’air n’a aucun mouvement",
-    "Le caoutchouc fabrique de l’air"
+    "Le caoutchouc fabrique de l’air",
+    "Le ballon aspire le vide extérieur"
   ],
   "q111": [
     "La gravité est plus faible",
     "La masse disparaît",
-    "Le corps rétrécit"
+    "Le corps rétrécit",
+    "La balance change la masse du corps"
   ],
   "q112": [
     "Un élément d’image",
     "Une pile miniature",
-    "Un type de câble"
+    "Un type de câble",
+    "Un fichier sonore"
   ],
   "q113": [
     "Pour réduire leur taille",
     "Pour supprimer Internet",
-    "Pour changer la langue des fichiers"
+    "Pour changer la langue des fichiers",
+    "Pour augmenter leur taille"
   ],
   "q114": [
     "Mesurer la température",
     "Créer une image",
-    "Émettre un mot de passe"
+    "Émettre un mot de passe",
+    "Mesurer uniquement le volume sonore"
   ],
   "q115": [
     "Réguler la lumière entrant dans l’œil",
     "Changer la couleur des cheveux",
-    "Écouter les sons"
+    "Écouter les sons",
+    "Modifier la longueur du nez"
   ],
   "q116": [
     "Aider l’air à entrer dans les poumons",
     "Fabriquer des os",
-    "Filtrer le sang"
+    "Filtrer le sang",
+    "Produire la salive"
   ],
   "q117": [
     "Protéger la surface de la dent",
     "Transporter les messages nerveux",
-    "Faire grandir les gencives"
+    "Faire grandir les gencives",
+    "Déplacer la mâchoire"
   ],
   "q118": [
     "Un groupe d’îles",
     "Un désert de sable",
-    "Un seul sommet"
+    "Un seul sommet",
+    "Une chaîne de montagnes terrestres"
   ],
   "q119": [
     "Le fleuve rejoint la mer ou l’océan",
     "La rivière ne contient jamais d’eau",
-    "Le fleuve est toujours gelé"
+    "Le fleuve est toujours gelé",
+    "Le fleuve est toujours salé"
   ],
   "q120": [
     "Montrer le relief",
     "Indiquer les langues parlées",
-    "Mesurer le vent"
+    "Mesurer le vent",
+    "Compter les habitants"
   ],
   "q121": [
     "La fusion nucléaire",
     "La combustion de bois",
-    "La réflexion de la Lune"
+    "La réflexion de la Lune",
+    "Une batterie géante"
   ],
   "q122": [
     "Une étoile produit de l’énergie par fusion",
     "Une planète est toujours plus grande",
-    "Les deux sont identiques"
+    "Les deux sont identiques",
+    "Une planète produit toujours sa lumière"
   ],
   "q123": [
     "Un corps riche en glace et poussière",
     "Une planète en feu",
-    "Un satellite artificiel"
+    "Un satellite artificiel",
+    "Un nuage de pluie terrestre"
   ],
   "q124": [
     "La différence de pression",
     "La gravité s’arrête",
-    "Le verre devient magnétique"
+    "Le verre devient magnétique",
+    "La vitre libère de la colle"
   ],
   "q125": [
     "Il conduit mieux la chaleur",
     "Il est toujours sous zéro",
-    "Il contient du vent"
+    "Il contient du vent",
+    "Il a nécessairement moins de degrés"
   ],
   "q126": [
     "La tension superficielle",
     "La lumière les pousse",
-    "Le savon contient des ressorts"
+    "Le savon contient des ressorts",
+    "La gravité dessine un cercle parfait"
   ]
 }
