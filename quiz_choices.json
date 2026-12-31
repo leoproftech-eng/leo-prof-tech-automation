@@ -466,5 +466,185 @@
     "Limiter l’accès aux données",
     "Augmenter le stockage",
     "Améliorer la caméra"
+  ],
+  "q091": [
+    "Elle s’évapore",
+    "Elle devient du sable",
+    "Elle se transforme en pierre"
+  ],
+  "q092": [
+    "La vapeur se condense",
+    "Le verre produit de l’eau",
+    "L’eau traverse le verre"
+  ],
+  "q093": [
+    "Gouttelettes ou cristaux de glace",
+    "De la fumée uniquement",
+    "Du coton"
+  ],
+  "q094": [
+    "Pour coder deux états",
+    "Pour supprimer tous les nombres",
+    "Pour économiser le clavier"
+  ],
+  "q095": [
+    "Stocker temporairement les données actives",
+    "Imprimer des documents",
+    "Connecter un écran"
+  ],
+  "q096": [
+    "Le SSD utilise une mémoire électronique",
+    "Le SSD ne stocke rien",
+    "Le disque dur est toujours plus petit"
+  ],
+  "q097": [
+    "Relier les os et permettre certains mouvements",
+    "Fabriquer les cheveux",
+    "Transporter l’air"
+  ],
+  "q098": [
+    "Transporter l’oxygène",
+    "Décomposer les aliments",
+    "Commander les muscles"
+  ],
+  "q099": [
+    "Humidifier et commencer la digestion",
+    "Transformer les dents en os",
+    "Remplacer les poumons"
+  ],
+  "q100": [
+    "Une terre presque entourée d’eau",
+    "Une montagne sous la mer",
+    "Un lac sans rivière"
+  ],
+  "q101": [
+    "Nord-sud et est-ouest",
+    "Altitude et profondeur",
+    "Température et humidité"
+  ],
+  "q102": [
+    "Une sphère ne s’aplatit pas sans déformation",
+    "La Terre change de taille chaque jour",
+    "Les océans effacent les cartes"
+  ],
+  "q103": [
+    "Jupiter",
+    "Mars",
+    "Mercure"
+  ],
+  "q104": [
+    "Ils réfléchissent la lumière du Soleil",
+    "Ils sont faits de flammes",
+    "Ils produisent leur propre électricité"
+  ],
+  "q105": [
+    "Des matériaux riches en fer oxydé",
+    "Des océans de peinture",
+    "Des arbres rouges"
+  ],
+  "q106": [
+    "La réfraction de la lumière",
+    "Le crayon fond",
+    "Le verre attire le crayon"
+  ],
+  "q107": [
+    "Le son se réfléchit",
+    "L’air cesse de vibrer",
+    "Les murs fabriquent des mots"
+  ],
+  "q108": [
+    "La lentille dévie la lumière",
+    "Elle gonfle réellement l’objet",
+    "Elle augmente la masse"
+  ],
+  "q109": [
+    "Elle absorbe davantage de lumière",
+    "Elle crée des rayons solaires",
+    "Elle bloque toute chaleur"
+  ],
+  "q110": [
+    "Les molécules exercent une pression",
+    "L’air n’a aucun mouvement",
+    "Le caoutchouc fabrique de l’air"
+  ],
+  "q111": [
+    "La gravité est plus faible",
+    "La masse disparaît",
+    "Le corps rétrécit"
+  ],
+  "q112": [
+    "Un élément d’image",
+    "Une pile miniature",
+    "Un type de câble"
+  ],
+  "q113": [
+    "Pour réduire leur taille",
+    "Pour supprimer Internet",
+    "Pour changer la langue des fichiers"
+  ],
+  "q114": [
+    "Mesurer la température",
+    "Créer une image",
+    "Émettre un mot de passe"
+  ],
+  "q115": [
+    "Réguler la lumière entrant dans l’œil",
+    "Changer la couleur des cheveux",
+    "Écouter les sons"
+  ],
+  "q116": [
+    "Aider l’air à entrer dans les poumons",
+    "Fabriquer des os",
+    "Filtrer le sang"
+  ],
+  "q117": [
+    "Protéger la surface de la dent",
+    "Transporter les messages nerveux",
+    "Faire grandir les gencives"
+  ],
+  "q118": [
+    "Un groupe d’îles",
+    "Un désert de sable",
+    "Un seul sommet"
+  ],
+  "q119": [
+    "Le fleuve rejoint la mer ou l’océan",
+    "La rivière ne contient jamais d’eau",
+    "Le fleuve est toujours gelé"
+  ],
+  "q120": [
+    "Montrer le relief",
+    "Indiquer les langues parlées",
+    "Mesurer le vent"
+  ],
+  "q121": [
+    "La fusion nucléaire",
+    "La combustion de bois",
+    "La réflexion de la Lune"
+  ],
+  "q122": [
+    "Une étoile produit de l’énergie par fusion",
+    "Une planète est toujours plus grande",
+    "Les deux sont identiques"
+  ],
+  "q123": [
+    "Un corps riche en glace et poussière",
+    "Une planète en feu",
+    "Un satellite artificiel"
+  ],
+  "q124": [
+    "La différence de pression",
+    "La gravité s’arrête",
+    "Le verre devient magnétique"
+  ],
+  "q125": [
+    "Il conduit mieux la chaleur",
+    "Il est toujours sous zéro",
+    "Il contient du vent"
+  ],
+  "q126": [
+    "La tension superficielle",
+    "La lumière les pousse",
+    "Le savon contient des ressorts"
   ]
 }
